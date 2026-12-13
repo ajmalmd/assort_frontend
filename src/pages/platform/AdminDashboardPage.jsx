@@ -38,7 +38,7 @@ const AdminDashboardPage = () => {
   const statCards = [
     {
       label: "Total Revenue",
-      value: `₹${summary?.totalRevenue || 0}`,
+      value: `₹${summary?.thisMonthRevenue || 0}`,
       subtext: "This month",
       icon: IndianRupee,
       color: "text-green-600",
@@ -144,8 +144,8 @@ const AdminDashboardPage = () => {
           <div className="space-y-4">
             {[
               {
-                label: "Active",
-                value: organizationStats?.active,
+                label: "Subscribed",
+                value: organizationStats?.subscribed,
                 color: "bg-green-100 text-green-800",
               },
               {
